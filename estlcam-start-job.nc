@@ -5,6 +5,8 @@
 (Required tools:)
 <tools>
 
+M05
+G04 P2000
 G54 X150 Y2000 Z0 (move to boot spot)
 MSG "REMOVE DUST BOOT"
 M00
